@@ -26,4 +26,13 @@
 - Project/Task owners can edit and delete a task
 
 ## Comments
-- 
+- Users can comment on tasks for projects they are a part of
+- Users can edit and delete their comments on the tasks page
+
+## Search
+- Users can search for projects and tasks using a persisting search navigation bar
+
+## Bonus features / Stretch Goals
+- Interactive notepad for users on their dashboard
+- Goals section on users dashboard where users can add, remove, or edit personal goals and track them easily
+- Customizable dashboard through reordering sections/widgets or adding unique colors, 
