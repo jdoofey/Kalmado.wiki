@@ -13,7 +13,7 @@ As a returning user, I want to be able to log back into my account and see my sa
 - If I try to log in with the wrong information, I want validation errors to show up that inform me what information was incorrect.
 
 ### Sign out
-- As a logged in user, I want to be able to sign out of my account easily.
+As a logged in user, I want to be able to sign out of my account easily.
 
 ### Demo User Button
 As a visiting user, I want to be able to try out various features of the website.
