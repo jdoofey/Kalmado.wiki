@@ -1,0 +1,22 @@
+
+##
+
+## User
+### Sign up
+- As a new user, I want to be able to create an account so that I can use the website.
+- After successfully signing in, I want the website to log me in, and redirect me to my dashboard.
+- If I try to sign up with bad data, I want to see validation errors so that I know what I need to fix.
+
+### Log in
+- As a returning user, I want to be able to log back into my account and see my saved projects and tasks.
+- When I log in successfully, I want to be redirected to my dashboard, with an overview of my projects and tasks.
+- If I try to log in with the wrong information, I want validation errors to show up that inform me what information was incorrect.
+
+### Sign out
+- As a logged in user, I want to be able to sign out of my account easily.
+
+### Demo User Button
+- As a visiting user, I want to be able to try out various features of the website.
+- After clicking an easily accessible Demo User button, I want to be redirected to the demo user's dashboard.
+- After interacting with various features of the site, I want to be able to log out of the demo user account and be redirected
+to the websites splash page
