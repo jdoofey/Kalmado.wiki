@@ -6,6 +6,7 @@
 
 ## Project Dashboard
 ![Project Dashboard](https://i.imgur.com/BOeg5Uq.png)
+* note: menu on the left is COLLAPSABLE
 
 ## Project Details board
 ![Project Details](https://i.imgur.com/KVROewQ.png)
