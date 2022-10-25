@@ -1,4 +1,3 @@
-##
 
 ## Users
 - Sign up a new user
